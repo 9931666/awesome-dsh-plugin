@@ -1,0 +1,12 @@
+Adds one entry for dsh-plugin-TreeRouteKB, a database-map plugin for
+DeepSeek Harness.
+
+It parses a SQL schema (pasted DDL, direct MySQL/PostgreSQL, or a SQLite
+file path) and turns it into a navigable tree, so the AI can find the right
+table and a copyable join path instead of guessing table names. Seven tools,
+including static index/slow-query hints and an explicitly-invoked row
+sampler that never persists its output. Structure-only: it never runs user
+SQL, never reads data rows outside that sampler, and never alters schemas.
+
+Repo: https://github.com/9931666/dsh-plugin-TreeRouteKB
+npm:  @y9931666/dsh-plugin-treeroute-kb
